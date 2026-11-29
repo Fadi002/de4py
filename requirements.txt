@@ -6,6 +6,6 @@ pycryptodome
 pypresence
 xdis
 pyinstaller
-sentry-sdk
+sentry-sdk<3
 pefile
 six
